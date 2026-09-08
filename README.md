@@ -1,6 +1,6 @@
 # Adamant Agent Skills
 
-Skills for coding agents working on [Adamant](https://github.com/lasp/adamant) embedded flight software: 28 skills, about 27K lines, each pattern checked by compiling against a real GNAT/GNATprove toolchain. Together with [admt](https://github.com/lasp/admt) they are an experimental front end for users and agents; Adamant's own documentation remains the reference, and the skill set and its conventions may change between releases.
+Skills for coding agents working on [Adamant](https://github.com/lasp/adamant) embedded flight software: 29 skills, about 27K lines, each pattern checked by compiling against a real GNAT/GNATprove toolchain. Together with [admt](https://github.com/lasp/admt) they are an experimental front end for users and agents; Adamant's own documentation remains the reference, and the skill set and its conventions may change between releases.
 
 ## Repository Overview
 
@@ -28,6 +28,7 @@ Skills for coding agents working on [Adamant](https://github.com/lasp/adamant) e
 - `adamant-style` — Ada/YAML/Python style rules
 - `adamant-tools` — Python utilities: inspector, scaffolder, YAML validator
 - `adamant-implementation-metrics` — Target bytes, linked-image deltas, instruction counts and proof status for a change or two variants
+- `adamant-fsm-equivalence` — State machines checked against a specification by reachability, transition coverage from test records, linear-map checks for CRC and randomizer code
 
 ### Specialized
 - `adamant-formal-verification` — SPARK contracts, GNATprove, ghost lemmas

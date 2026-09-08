@@ -107,7 +107,7 @@ Behind this: a headless `env use` pins only your session and **never moves the g
 
 Read `adamant-skill-selector/SKILL.md` first. It routes your task to the right 1-2 skills.
 
-## Skill Inventory (24 skills + 4 meta-skills = 28 total, ~26600 lines with refs)
+## Skill Inventory (25 skills + 4 meta-skills = 29 total, ~27200 lines with refs)
 
 | Skill | Lines | Purpose |
 |-------|-------|---------|
@@ -121,6 +121,7 @@ Read `adamant-skill-selector/SKILL.md` first. It routes your task to the right 1
 | `adamant-formal-verification` | 2200 | SPARK contracts, GNATprove, ghost lemmas, proof chains, numeric proof methods |
 | `adamant-spark-logic-packages` | 76 | SPARK extraction shape, silver-by-default posture, review-recurrent idioms |
 | `adamant-implementation-metrics` | 409 | Target bytes, linked-image deltas, instruction counts and proof status for a change or two variants |
+| `adamant-fsm-equivalence` | 611 | State machines checked against a specification by reachability, transition coverage from test records, linear-map checks for CRC and randomizer code |
 | `adamant-build-system` | 1057 | Redo commands, code gen, build paths |
 | `adamant-debugging` | 1139 | Three-layer debugging: GDB (tests/assemblies), post-mortem LCH/stack-trace triage + symbolizer script, target/compiler pitfalls |
 | `adamant-cosmos-testing` | 1051 | Integration test scripts via COSMOS scripting API |
@@ -136,7 +137,7 @@ Read `adamant-skill-selector/SKILL.md` first. It routes your task to the right 1
 | `adamant-generator-dev` | 672 | Custom generators: Ada source, YAML types, HTML docs, ground artifacts from YAML |
 | `high-assurance-design` | 324 | Design-by-invariant, non-goals, formal verification |
 
-**Total:** ~26600 lines across all 28 skills (SKILL.md, references, and scripts)
+**Total:** ~27200 lines across all 29 skills (SKILL.md, references, and scripts)
 
 ## Meta-Skills
 
